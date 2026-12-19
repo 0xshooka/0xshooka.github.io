@@ -13,8 +13,8 @@ const { title, description } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 
 const defaultDescription = lang === 'ja'
-  ? '群青研究所 — AIをはじめとするテクノロジーを通じて、ライフサイエンスに貢献する研究・開発活動。'
-  : 'Cyanos Lab — contributing to life science through AI and other technologies.';
+  ? '群青研究所 — AI・情報セキュリティ・ライフサイエンスを中心とした研究・ソフトウェア開発活動。'
+  : 'Cyanos Lab — independent research and software development in AI, information security, and life science.';
 const metaDescription = description ?? defaultDescription;
 ---
 
